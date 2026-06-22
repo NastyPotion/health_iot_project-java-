@@ -1,0 +1,7 @@
+target/
+*.class
+*.jar
+.project
+.classpath
+.settings/
+data/
